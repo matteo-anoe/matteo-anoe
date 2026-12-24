@@ -7,6 +7,13 @@ Dopo il diploma in Informatica e la laurea all'Università degli Studi di Padova
 > 🎯 **Obiettivo:** Posizione junior in ambito **Data Engineering**, **Data Analytics** o **Business Intelligence** all’interno di realtà data-driven o società di consulenza, dove mettere a frutto la sintesi tra competenze tecniche, cura per la qualità dei flussi e visione analitica.
 > 
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#tech-stack)
+[![SQL](https://img.shields.io/badge/SQL-MariaDB%20%2F%20MySQL-003545?style=for-the-badge&logo=mariadb&logoColor=white)](#tech-stack)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](#tech-stack)
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#tech-stack)
+[![Git](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](#tech-stack)
+
+
 ---
 
 ## 🛠️ Tech Stack
