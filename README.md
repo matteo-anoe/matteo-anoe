@@ -23,11 +23,11 @@ Dopo il diploma in Informatica e la laurea all'Università degli Studi di Padova
 
 ### **📌 Progetti in evidenza**
 
-- **Dashboard Bestseller Internazionali (Power BI + Python)**
+- [**Dashboard Bestseller Internazionali (Python + Power BI)**](https://github.com/matteo-anoe/biblioteca-data-visualization)
     
     Pulizia e normalizzazione in Python (`Pandas`) del dataset grezzo `international_bestsellers_dataset.csv`, seguita dalla creazione di una dashboard interattiva in Power BI con misure DAX e trasformazioni in Power Query per l'analisi di trend di vendita, generi e autori.
     
-- **Tesi di Laurea: Analisi Empirica sul Voto Obbligatorio**
+- [**Tesi di Laurea: Il voto obbligatorio come rimedio all'astensionismo elettorale: un'analisi dei casi di Belgio e Australia**](https://hdl.handle.net/20.500.12608/111186)
     
     Studio comparativo sui casi di Belgio e Australia (*Scienze Politiche, Relazioni Internazionali, Diritti Umani* - Università di Padova, 93/110), focalizzato sull'analisi dell'astensionismo elettorale
     
@@ -39,21 +39,20 @@ Dopo il diploma in Informatica e la laurea all'Università degli Studi di Padova
 - **Junior Data Engineer (Generation Italy)**
   
     Percorso pratico e collaborativo focalizzato su raccolta, trasformazione, archiviazione e visualizzazione dei dati, con metodologia Agile/SCRUM e Project Work su casi reali.
-- **Laurea Triennale - Università degli Studi di Padova**
-**Scienze Politiche, Relazioni Internazionali e Diritti Umani** (93/110).
+- **Laurea Triennale - Università degli Studi di Padova - Scienze Politiche, Relazioni Internazionali e Diritti Umani** (93/110)
 
-  Tesi sul voto obbligatorio e l’astensionismo elettorale (Belgio e Australia) basata sull’analisi comparata dei dati di affluenza tramite International IDEA. L’interesse per l’analisi dati è poi maturato tramite studio autonomo (risorse online e YouTube) fino all’ingresso in Generation Italy.   
+  Tesi "Il voto obbligatorio come rimedio all'astensionismo elettorale: un'analisi dei casi di Belgio e Australia" basata sull’analisi comparata dei dati di affluenza tramite International IDEA. L’interesse per l’analisi dati è poi maturato tramite studio autonomo (risorse online e YouTube) fino all’ingresso in Generation Italy.   
 - **Diploma Tecnico - ITIS C. Zuccante (Mestre) - Informatica**
 
   Basi di programmazione (Java), database relazionali (SQL), architetture di sistema e reti.
 - **Certificazioni**
 
-  LanguageCert Communicator B2 International ESOL: Listening, Reading, Writing and Speaking (2025).
+  **LanguageCert Communicator B2 International ESOL: Listening, Reading, Writing and Speaking** (2025).
 ---
 
 ## 🧩 Competenze trasversali
 
-Esperienze come **istruttore di arrampicata sportiva indoor** e cameriere nel **servizio di sala** hanno consolidato:
+Le esperienze precedenti come **istruttore di arrampicata sportiva indoor** e nel **servizio di sala** mi hanno aiutato a sviluppare competenze trasversali fondamentali anche nel lavoro sui dati:
 
 - Comunicazione chiara e lavoro in team
 - Gestione delle priorità e affidabilità
@@ -63,5 +62,5 @@ Esperienze come **istruttore di arrampicata sportiva indoor** e cameriere nel **
 
 ## 📫 Contatti
 
-- **LinkedIn:** https://www.linkedin.com/in/matteo-anoe
-- **Email:** mailto:matteo.anoe98@gmail.com
+- **LinkedIn:** [linkedin.com/in/matteo-anoe](https://www.linkedin.com/in/matteo-anoe)
+- **Email:** [matteo.anoe98@gmail.com](mailto:matteo.anoe98@gmail.com)
